@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Início</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="telainicial.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <div class="acoes-centro">
+        <a href="../botao/adicionar.html"><img src="../img/adicionar.jpg" alt="Adicionar" /></a>
+        <a href="../botao/retirar.html"><img src="../img/remover.png" alt="Remover" /></a>
+      </div>
+      <div class="perfil">
+        <a href="../tela do perfil/perfil.html"><img src="../img/perfil.png" alt="Perfil" /></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="grafico">
+      <h2>Gastos Mensais</h2>
+      <canvas id="graficoMensal"></canvas>
+      <p class="descricao-grafico">Visualize seus gastos totais por mês.</p>
+    </section>
+
+    <section class="tabela">
+      <div class="titulo-tabela">
+        <h2>Histórico de Gastos</h2>
+
+      </div>
+
+      <div class="controle-mes">
+        <button id="mesAnterior">◀</button>
+        <span id="mesAtual"></span>
+        <button id="mesProximo">▶</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Data</th>
+            <th>Categoria</th>
+            <th>Descrição</th>
+            <th>Valor</th>
+          </tr>
+        </thead>
+        <tbody id="tabela-corpo">
+          <!-- Preenchido via JS -->
+        </tbody>
+      </table>
+      <p class="descricao-grafico">Lista de todos os gastos do mês selecionado.</p>
+    </section>
+  </main>
+
+  <script src="telainicial.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Perfil do Usuário</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="perfil.css" />
+</head>
+<body>
+  <div class="perfil-container">
+    <h1>Meu Perfil</h1>
+
+    <div class="perfil-info">
+      <div class="foto-perfil">
+        <img id="fotoUsuario" src="../img/perfil.png" alt="Foto de Perfil" />
+        <label class="botao-foto">
+          Escolher foto
+          <input type="file" id="inputFoto" accept="image/*" hidden />
+        </label>
+      </div>
+
+      <div class="dados-usuario">
+        <label for="nomeUsuario">Nome:</label>
+        <input type="text" id="nomeUsuario" />
+
+        <button id="salvarPerfil" class="botao-principal">Salvar Alterações</button>
+        <button id="excluirConta" class="botao-excluir">Excluir Conta</button>
+        <button id="voltarTelaInicial" class="botao-voltar">Voltar para Tela Inicial</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="perfil.js"></script>
+
+  <script>
+    document.getElementById("voltarTelaInicial").addEventListener("click", () => {
+      window.location.href = "../tela%20inicial/telainicial.html";
+    });
+  </script>
+</body>
+</html>
